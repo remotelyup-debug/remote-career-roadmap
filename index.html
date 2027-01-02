@@ -1,77 +1,222 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Remote Customer Service Career Roadmap | RemotelyUp</title>
-<link rel="canonical" href="https://remotelyup.com/free-tools/remote-customer-service-career-roadmap/">
-<meta name="description" content="Paste a remote customer service job ad, see your skill gaps and warning signs, and get your next steps.">
-<style>
-:root{--bg:#fff;--c:#1E3973;--card:#F3F7FD}
-@media(prefers-color-scheme:dark){:root{--bg:#0d1630;--c:#eaf1ff;--card:#17244a;color-scheme:dark}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--c);font:16px/1.5 Inter,system-ui,sans-serif}
-main{max-width:640px;margin:auto;padding:20px}
-h1{line-height:1.15;font-size:30px}
-textarea{width:100%;min-height:170px;padding:12px;border:2px solid #0067F8;border-radius:12px;background:var(--bg);color:var(--c);font:inherit}
-button{width:100%;padding:13px;margin:8px 0;border:2px solid #0067F8;border-radius:12px;background:#0067F8;color:#fff;font:700 16px system-ui,sans-serif}
-button.alt{background:transparent;color:var(--c)}
-.s{background:var(--card);border-left:5px solid #F89100;border-radius:10px;padding:12px;margin:10px 0}
-.s label{display:block;padding:4px 0}
-.red{border-color:#d33}
-a{color:#0067F8;font-weight:600}
-@media(prefers-color-scheme:dark){a{color:#7db1ff}}
-progress{width:100%;accent-color:#F89100}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Build a practical remote customer service career roadmap for chat, email, or phone support. Free, private, and beginner-friendly.">
+  <title>Remote Customer Service Career Roadmap | RemotelyUp</title>
+  <link rel="canonical" href="https://remotelyup.com/free-tools/remote-customer-service-career-roadmap/">
+  <style>
+    :root {
+      --navy:#102a43; --blue:#1769aa; --blue-light:#eaf4fc;
+      --orange:#f28c28; --ink:#243b53; --muted:#627d98;
+      --line:#d9e2ec; --surface:#ffffff; --bg:#f4f8fc;
+      --green:#18794e; --green-bg:#e9f7ef;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; background:var(--bg); color:var(--ink);
+      font-family:Arial, Helvetica, sans-serif; line-height:1.55;
+    }
+    .wrap { width:min(920px, calc(100% - 32px)); margin:36px auto; }
+    .brand { display:flex; align-items:center; gap:10px; margin-bottom:18px; color:var(--navy); font-weight:800; letter-spacing:.2px; }
+    .brand-mark { width:34px; height:34px; border-radius:10px; display:grid; place-items:center; background:var(--orange); color:white; font-weight:900; }
+    .panel { background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:clamp(22px, 5vw, 42px); box-shadow:0 10px 30px rgba(16,42,67,.06); }
+    h1 { color:var(--navy); font-size:clamp(28px, 5vw, 40px); line-height:1.15; margin:0 0 10px; }
+    .intro { color:var(--muted); margin:0 0 28px; font-size:16px; }
+    .privacy { display:inline-flex; align-items:center; gap:8px; background:var(--green-bg); color:var(--green); border-radius:30px; padding:7px 12px; font-size:13px; font-weight:700; margin-bottom:26px; }
+    .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    label { display:block; color:var(--navy); font-weight:700; margin-bottom:8px; }
+    select { width:100%; padding:14px 13px; border:1px solid #bcccdc; border-radius:10px; background:white; color:var(--ink); font-size:16px; }
+    select:focus, button:focus, a:focus { outline:3px solid #9cccf2; outline-offset:2px; }
+    .primary { margin-top:24px; width:100%; border:0; border-radius:10px; padding:15px 20px; background:var(--blue); color:white; font-size:16px; font-weight:800; cursor:pointer; }
+    .primary:hover { background:#12558b; }
+    .note { color:var(--muted); font-size:13px; margin:20px 0 0; }
+    #result { margin-top:26px; }
+    .result-head { border-radius:13px; padding:20px; background:var(--blue-light); border-left:5px solid var(--orange); }
+    .result-head h2 { margin:0 0 6px; color:var(--navy); font-size:23px; }
+    .result-head p { margin:0; color:var(--muted); }
+    .progress-wrap { margin:20px 0; }
+    .progress-label { display:flex; justify-content:space-between; gap:12px; font-size:13px; color:var(--muted); margin-bottom:7px; }
+    .progress { height:9px; border-radius:20px; background:#e5edf5; overflow:hidden; }
+    .progress > div { height:100%; width:0; background:var(--orange); transition:width .2s ease; }
+    .steps { display:grid; gap:13px; }
+    .step { border:1px solid var(--line); border-radius:12px; padding:17px; display:grid; grid-template-columns:28px 1fr; gap:12px; background:#fff; }
+    .step input { width:19px; height:19px; margin:3px 0 0; accent-color:var(--blue); }
+    .step h3 { margin:0 0 5px; color:var(--navy); font-size:17px; }
+    .step p { margin:0; color:var(--muted); font-size:14px; }
+    .resource-box { margin-top:22px; padding:19px; background:#fff8ef; border:1px solid #f8d9b5; border-radius:12px; }
+    .resource-box h3 { margin:0 0 8px; color:var(--navy); }
+    .resource-box ul { margin:8px 0 0; padding-left:20px; }
+    .resource-box li { margin:6px 0; }
+    .resource-box a, footer a { color:var(--blue); font-weight:700; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .secondary { border:1px solid var(--blue); color:var(--blue); background:white; padding:11px 15px; border-radius:9px; font-weight:700; cursor:pointer; }
+    .secondary:hover { background:var(--blue-light); }
+    footer { text-align:center; color:var(--muted); font-size:13px; padding:20px 8px 0; }
+    footer p { margin:6px 0; }
+    @media (max-width:640px) {
+      .wrap { margin:18px auto; width:min(100% - 22px, 920px); }
+      .form-grid { grid-template-columns:1fr; gap:15px; }
+      .panel { border-radius:14px; padding:22px 17px; }
+      .actions button { flex:1; }
+    }
+    @media print {
+      body { background:white; } .wrap { width:100%; margin:0; }
+      .brand, form, footer, .actions { display:none !important; }
+      .panel { border:0; box-shadow:none; padding:0; }
+      #result { margin:0; }
+    }
+  </style>
 </head>
 <body>
-<main>
-<h1>Is this job right for you? Paste the ad.</h1>
-<p>See what it asks for, what you are missing and what to check. Your text stays in your browser.</p>
-<textarea id="ad" aria-label="Job ad" placeholder="Paste a remote customer service job ad here"></textarea>
-<button id="go">Analyze this job</button>
-<button id="demo" class="alt">Try a sample ad</button>
-<div id="out" aria-live="polite"></div>
-<p><small>This tool matches keywords and can miss things. It does not promise a job. Read the full ad. More free help: <a href="https://remotelyup.com/" target="_blank" rel="noopener">RemotelyUp</a></small></p>
-</main>
-<script>
-const $=id=>document.getElementById(id);
-const T="https://remotelyup.com/free-tools/",F="https://remotelyup.com/free-career-resources/";
-const needs=[["Live chat support",/live chat|chat support|\bchats\b/i],["Email support",/e-?mail support|respond(ing)? to e-?mails|via e-?mail/i],["Phone support",/phone|inbound|\bcalls\b/i],["Help desk or CRM software",/\bcrm\b|zendesk|salesforce|hubspot|freshdesk/i],["Strong written English",/written|grammar|writing skills/i],["Multitasking",/multi-?task|multiple chats|simultaneous/i],["Problem solving",/problem[- ]solv|troubleshoot|resolv/i],["Wired internet",/wired|ethernet/i],["Quiet workspace",/quiet|private (room|work ?space)/i],["Headset",/headset/i],["Your own computer",/own (computer|laptop|pc)|personal computer|windows 1[01]/i]];
-const flags=[["Asks you to pay a fee",/(registration|application|training|starter) fee|pay for (your )?(training|equipment|kit)/i],["Mentions Telegram or WhatsApp",/telegram|whatsapp/i],["Mentions checks, gift cards or crypto",/gift cards?|crypto|send you a che(ck|que)/i]];
-const steps=[["Practice the assessment test",T+"customer-service-assessment-test/"],["Match your resume to this ad",T+"ats-resume-keyword-matcher/"],["Check your eligibility",T+"remote-job-eligibility-checker/"],["Check for scams",T+"remote-job-scam-checker/"],["Practice the interview",T+"remote-job-interview-practice/"],["Track your application",F+"job-application-tracker-excel/"]];
-$("demo").onclick=()=>{$("ad").value="Remote chat support agent. Handle multiple chats in Zendesk. Strong written English and problem solving. 6 months of customer service experience. Typing 40 WPM. Wired internet, headset and quiet workspace required. Must live in the United States.";$("go").click()};
-$("go").onclick=()=>{
-const t=$("ad").value,out=$("out");
-if(t.trim().length<80){out.innerHTML="<p>Please paste the full job ad.</p>";return}
-const found=needs.filter(n=>n[1].test(t)).map(n=>n[0]);
-const w=t.match(/(\d{2,3})\s*(wpm|words (per|a) minute)/i);
-if(w||/typing\s+\d{2}\s*wpm/i.test(t))found.push("Typing speed of "+(w?w[1]:"the stated")+" WPM");
-const e=t.match(/(\d+)\+?\s*(year|month)s?[^.\n]{0,60}experience/i);
-if(e)found.push(e[1]+" "+e[2]+"(s) of experience");
-const red=flags.filter(f=>f[1].test(t)).map(f=>f[0]);
-const place=/united states|u\.s\.|must (live|reside)|eligible states|not hiring in/i.test(t)||/\bUS\b/.test(t);
-let h="<h2>What this ad asks for</h2>";
-h+=found.length?"<p>Tick what you already have.</p><div class='s'>"+found.map(x=>"<label><input type='checkbox' class='have'> "+x+"</label>").join("")+"</div><p id='score'></p><progress id='bar' value='0' max='"+found.length+"'></progress>":"<p>No common requirements found. Read the ad carefully.</p>";
-if(place)h+="<div class='s'><b>Location rule spotted.</b> Check that you can apply from where you live.</div>";
-h+=red.length?"<div class='s red'><b>Check carefully:</b><br>"+red.join("<br>")+"<br>Verify on the official company website.</div>":"<div class='s'>No listed warning words found. This does not prove the job is real.</div>";
-h+="<h2>Your next steps</h2>"+steps.map((s,i)=>"<div class='s'>"+(i+1)+". <a href='"+s[1]+"' target='_blank' rel='noopener'>"+s[0]+"</a></div>").join("");
-h+="<button id='save'>Download my result card</button>";
-out.innerHTML=h;
-const boxes=[...out.querySelectorAll(".have")];
-const update=()=>{if(!boxes.length)return;const n=boxes.filter(b=>b.checked).length;$("bar").value=n;$("score").textContent="You ticked "+n+" of "+boxes.length+" requirements."};
-boxes.forEach(b=>b.onchange=update);update();
-$("save").onclick=()=>{
-const c=document.createElement("canvas");c.width=1080;c.height=1350;
-const x=c.getContext("2d");
-x.fillStyle="#1E3973";x.fillRect(0,0,1080,1350);
-x.fillStyle="#fff";x.font="bold 56px sans-serif";x.fillText("My job readiness check",70,120);
-x.fillStyle="#F89100";x.fillRect(70,160,240,12);
-x.fillStyle="#fff";x.font="36px sans-serif";
-boxes.slice(0,14).forEach((b,i)=>x.fillText((b.checked?"✓  ":"○  ")+b.parentNode.textContent.trim(),70,260+i*66));
-x.font="bold 40px sans-serif";x.fillText("remotelyup.com",70,1280);
-const a=document.createElement("a");a.href=c.toDataURL("image/png");a.download="my-job-check.png";a.click()};
-};
-</script>
+  <main class="wrap">
+    <div class="brand"><span class="brand-mark">R</span><span>RemotelyUp</span></div>
+    <section class="panel">
+      <h1>Remote Customer Service Career Roadmap</h1>
+      <p class="intro">Pick your goal and experience. Get practical next steps to prepare for remote customer service work.</p>
+      <div class="privacy"><span aria-hidden="true">✓</span> Nothing is collected or sent.</div>
+
+      <form id="roadmapForm">
+        <div class="form-grid">
+          <div>
+            <label for="goal">Your goal</label>
+            <select id="goal" name="goal">
+              <option value="chat">Chat support</option>
+              <option value="email">Email support</option>
+              <option value="phone">Phone support</option>
+            </select>
+          </div>
+          <div>
+            <label for="experience">Your experience</label>
+            <select id="experience" name="experience">
+              <option value="none">No experience</option>
+              <option value="some">Some experience</option>
+            </select>
+          </div>
+        </div>
+        <button class="primary" type="submit">Build my roadmap</button>
+      </form>
+
+      <div id="result" aria-live="polite"></div>
+      <p class="note">A guide only. It does not promise a job. Your progress depends on practice, preparation, and the requirements of each employer.</p>
+    </section>
+    <footer>
+      <p>More free resources: <a href="https://remotelyup.com/" target="_blank" rel="noopener noreferrer">RemotelyUp</a></p>
+      <p>Free career guidance for remote job seekers.</p>
+    </footer>
+  </main>
+
+  <script>
+    const roadmaps = {
+      chat: {
+        title: "Chat Support Roadmap",
+        focus: "Focus on clear written communication, fast and accurate typing, and solving customer problems without a phone call.",
+        common: [
+          ["Understand the role", "Read 5–10 chat support job descriptions. Note common tasks such as answering questions, checking orders, troubleshooting, and escalating complex issues."],
+          ["Practice written communication", "Write short, polite replies to sample customer questions. Use a greeting, acknowledge the issue, give clear steps, and close professionally."],
+          ["Build typing accuracy", "Practice typing for 10–15 minutes a day. Aim for accuracy first, then gradually improve your speed."],
+          ["Learn basic support tools", "Explore help-desk concepts such as tickets, tags, canned replies, customer notes, and live-chat queues. Try a free demo or tutorial."],
+          ["Prepare job application materials", "Create a one-page resume that highlights communication, problem-solving, computer skills, reliability, and any customer-facing experience."]
+        ],
+        beginner: ["Create 5 sample chat conversations for common issues: late delivery, refund request, login problem, product question, and account update.", "Practice asking one useful clarifying question before suggesting a solution.", "Prepare a quiet workspace and check your internet connection and computer basics."],
+        experienced: ["Turn your previous work into measurable examples: customer issues handled, response quality, tools used, or process improvements.", "Prepare examples of handling an upset customer, managing several chats, and escalating an issue correctly.", "Update your resume with relevant support systems and customer service results you can honestly support."]
+      },
+      email: {
+        title: "Email Support Roadmap",
+        focus: "Focus on professional writing, understanding customer issues, organizing tickets, and giving complete answers.",
+        common: [
+          ["Understand the role", "Review email support job descriptions. Look for tasks such as responding to inquiries, processing requests, documenting cases, and following up."],
+          ["Practice clear email writing", "Write replies with a useful subject, greeting, direct answer, next steps, and professional closing. Keep paragraphs short."],
+          ["Learn tone and proofreading", "Practice making replies polite and easy to understand. Check names, dates, links, spelling, and whether every part of the question was answered."],
+          ["Understand ticket workflows", "Learn the basics of ticket status, priority, tags, internal notes, service-level targets, and escalation."],
+          ["Prepare your resume", "Highlight writing, attention to detail, organization, problem-solving, and any experience helping customers or colleagues."]
+        ],
+        beginner: ["Draft 5 practice emails: order delay, refund question, password reset, product information, and complaint response.", "Create a simple checklist to proofread each reply before sending.", "Practice summarizing a customer's issue in one or two sentences."],
+        experienced: ["Prepare examples of handling a high volume of email requests while maintaining quality.", "Describe how you prioritize urgent cases and follow up on unresolved tickets.", "List support platforms, knowledge bases, or CRM tools you have actually used."]
+      },
+      phone: {
+        title: "Phone Support Roadmap",
+        focus: "Focus on speaking clearly, listening carefully, asking relevant questions, and guiding callers through solutions.",
+        common: [
+          ["Understand the role", "Review phone support job descriptions. Note expectations for inbound or outbound calls, schedules, call handling, and documentation."],
+          ["Practice call structure", "Use a simple flow: greet the caller, verify the issue, listen, clarify, explain the solution, confirm the result, and close politely."],
+          ["Build listening and speaking skills", "Practice speaking at a steady pace. Avoid interrupting, use simple language, and repeat key details to confirm understanding."],
+          ["Learn call documentation", "Practice writing short, factual call notes: reason for contact, steps taken, outcome, and any follow-up needed."],
+          ["Prepare your work setup", "Test your headset, microphone, internet stability, and quiet workspace. Check employer requirements before applying."]
+        ],
+        beginner: ["Record yourself practicing 3 short mock calls: a basic question, a frustrated customer, and a problem you need to escalate.", "Practice calm responses and avoid promising something you cannot confirm.", "Prepare a short introduction and a professional closing for practice calls."],
+        experienced: ["Prepare examples of de-escalation, first-contact resolution, meeting quality standards, and accurate call notes.", "Review any call-center systems or knowledge tools you have used and describe your level honestly.", "Practice explaining how you handle difficult calls while following company policy."]
+      }
+    };
+
+    const form = document.getElementById("roadmapForm");
+    const result = document.getElementById("result");
+
+    function escapeHtml(value) {
+      return value.replace(/[&<>"']/g, char => ({
+        "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
+      })[char]);
+    }
+
+    function renderRoadmap() {
+      const goal = document.getElementById("goal").value;
+      const experience = document.getElementById("experience").value;
+      const data = roadmaps[goal];
+      const extra = experience === "none" ? data.beginner : data.experienced;
+      const experienceLabel = experience === "none" ? "No experience" : "Some experience";
+      const steps = [...data.common, ["Your next practice tasks", extra.join(" ")]];
+
+      result.innerHTML = `
+        <div class="result-head">
+          <h2>${escapeHtml(data.title)}</h2>
+          <p>${escapeHtml(data.focus)}</p>
+          <p><strong>Starting point:</strong> ${experienceLabel}</p>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-label"><span>Your roadmap progress</span><span id="progressText">0 of ${steps.length} completed</span></div>
+          <div class="progress" role="progressbar" aria-label="Roadmap progress" aria-valuemin="0" aria-valuemax="${steps.length}" aria-valuenow="0" id="progressBar"><div id="progressFill"></div></div>
+        </div>
+        <div class="steps">
+          ${steps.map((step, index) => `
+            <label class="step" for="step-${index}">
+              <input type="checkbox" id="step-${index}" class="step-check">
+              <span><h3>${index + 1}. ${escapeHtml(step[0])}</h3><p>${escapeHtml(step[1])}</p></span>
+            </label>`).join("")}
+        </div>
+        <div class="resource-box">
+          <h3>Free practice resources</h3>
+          <ul>
+            <li><a href="https://www.gcfglobal.org/" target="_blank" rel="noopener noreferrer">GCFGlobal</a> – free lessons for digital and workplace skills.</li>
+            <li><a href="https://www.typing.com/" target="_blank" rel="noopener noreferrer">Typing.com</a> – typing practice for written support roles.</li>
+            <li><a href="https://remotelyup.com/" target="_blank" rel="noopener noreferrer">RemotelyUp</a> – free career tools and remote job-search guidance.</li>
+          </ul>
+        </div>
+        <div class="actions">
+          <button class="secondary" type="button" id="printBtn">Print / Save as PDF</button>
+          <button class="secondary" type="button" id="resetBtn">Reset checklist</button>
+        </div>`;
+
+      const checks = [...result.querySelectorAll(".step-check")];
+      const updateProgress = () => {
+        const done = checks.filter(check => check.checked).length;
+        document.getElementById("progressText").textContent = `${done} of ${checks.length} completed`;
+        document.getElementById("progressFill").style.width = `${(done / checks.length) * 100}%`;
+        document.getElementById("progressBar").setAttribute("aria-valuenow", done);
+      };
+      checks.forEach(check => check.addEventListener("change", updateProgress));
+      document.getElementById("printBtn").addEventListener("click", () => window.print());
+      document.getElementById("resetBtn").addEventListener("click", () => {
+        checks.forEach(check => check.checked = false);
+        updateProgress();
+      });
+      result.scrollIntoView({ behavior:"smooth", block:"start" });
+    }
+
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      renderRoadmap();
+    });
+  </script>
 </body>
 </html>
